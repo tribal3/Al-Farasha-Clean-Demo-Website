@@ -5,7 +5,7 @@ const en = {
   meta: {
     title: 'Al-Farasha Clean | Home & Building Cleaning and Pest Control in Hawally',
     description:
-      'Al-Farasha Clean provides home cleaning, building cleaning and pest control in Hawally, Kuwait. Contact the team on WhatsApp for enquiries and quotes.',
+      'Al-Farasha Clean provides home cleaning, building cleaning and pest control in Hawally, Kuwait. Request a service and share the details of your space.',
   },
   brand: {
     name: 'Al-Farasha Clean',
@@ -29,7 +29,7 @@ const en = {
     titleTop: 'Cleaner spaces,',
     titleAccent: 'a lighter everyday.',
     description:
-      'Home cleaning, building cleaning and pest control for homes and properties in Hawally, Kuwait. Tell us what you need and arrange your service directly over WhatsApp.',
+      'Home cleaning, building cleaning and pest control for homes and properties in Hawally, Kuwait. Tell us what you need and request your service through the contact form.',
     primaryCta: 'Request a service',
     secondaryCta: 'Chat on WhatsApp',
     tags: ['Home cleaning', 'Building cleaning', 'Pest control'],
@@ -88,12 +88,12 @@ const en = {
     body:
       'Our services cover home cleaning, building cleaning and pest control. Every space is different, so we begin by listening to what you need, then discuss the service that suits your situation.',
     body2:
-      'To request a service, ask a question or discuss a quote, message us directly on WhatsApp. It is the simplest way to reach the team and share the details of your space.',
+      'To request a service, ask a question or discuss a quote, use the contact form on this page. It is the simplest way to reach the team and share the details of your space.',
     checklist: [
       'Home cleaning',
       'Building cleaning',
       'Pest control',
-      'Direct WhatsApp contact',
+      'Direct contact',
     ],
     locationLabel: 'Find us in',
     locationValue: '169 St, Hawally, Kuwait',
@@ -131,7 +131,7 @@ const en = {
         text: 'Discuss cleaning and pest control together, so you do not need to coordinate several providers.',
       },
       {
-        title: 'Convenient WhatsApp contact',
+        title: 'Convenient contact',
         text: 'Share the details of your space, ask questions, and keep the conversation in one place.',
       },
     ],
@@ -141,7 +141,7 @@ const en = {
     eyebrow: 'How it works',
     title: 'Three simple steps to a cleaner space.',
     description:
-      'No lengthy forms or accounts. Start the conversation on WhatsApp and take it from there.',
+      'No accounts or lengthy process. Choose a service and share a few details about your space.',
     steps: [
       {
         number: '01',
@@ -150,8 +150,8 @@ const en = {
       },
       {
         number: '02',
-        title: 'Message us on WhatsApp',
-        text: 'Contact the team directly, tell us what you need, and share any details that help.',
+        title: 'Send your request',
+        text: 'Share what you need and any details that help us understand your space.',
       },
       {
         number: '03',
@@ -165,7 +165,7 @@ const en = {
     eyebrow: 'Contact & service request',
     title: 'Tell us what you need.',
     description:
-      'Send your enquiry through the form and it will open in WhatsApp with your details ready to send. You can also reach us directly using the contact information beside it.',
+      'Send your enquiry through the form and it will open in WhatsApp with your details ready to send. You can also find our location on this page.',
     info: {
       whatsappLabel: 'WhatsApp',
       whatsappValue: '+965 6505 9502',
@@ -212,6 +212,7 @@ const en = {
     whatsappCta: 'Chat on WhatsApp',
     locationLabel: 'Location',
     backToTop: 'Back to top',
+    credit: 'Website Concept by TRIBAL³',
     floatingWhatsapp: 'Chat with Al-Farasha Clean on WhatsApp',
   },
 }
@@ -222,7 +223,7 @@ const ar: Copy = {
   meta: {
     title: 'الفراشه كلين | تنظيف المنازل والمباني ومكافحة الحشرات في حولي',
     description:
-      'الفراشه كلين لخدمات تنظيف المنازل والمباني ومكافحة الحشرات في حولي، الكويت. تواصل مع الفريق عبر واتساب للاستفسار وطلب عرض السعر.',
+      'الفراشه كلين لخدمات تنظيف المنازل والمباني ومكافحة الحشرات في حولي، الكويت. اطلب خدمة وشارك تفاصيل مكانك.',
   },
   brand: {
     name: 'الفراشه كلين',
@@ -246,7 +247,7 @@ const ar: Copy = {
     titleTop: 'مساحات أنظف،',
     titleAccent: 'وحياة أكثر راحة.',
     description:
-      'خدمات تنظيف المنازل والمباني ومكافحة الحشرات للمنازل والعقارات في حولي، الكويت. أخبرنا بما تحتاجه، ورتّب خدمتك مباشرة عبر واتساب.',
+      'خدمات تنظيف المنازل والمباني ومكافحة الحشرات للمنازل والعقارات في حولي، الكويت. أخبرنا بما تحتاجه واطلب خدمتك عبر نموذج التواصل.',
     primaryCta: 'اطلب خدمة',
     secondaryCta: 'تواصل عبر واتساب',
     tags: ['تنظيف المنازل', 'تنظيف المباني', 'مكافحة الحشرات'],
@@ -305,12 +306,12 @@ const ar: Copy = {
     body:
       'تشمل خدماتنا تنظيف المنازل، وتنظيف المباني، ومكافحة الحشرات. كل مساحة لها احتياجاتها، لذلك نبدأ بالاستماع إلى ما تحتاجه، ثم نناقش معك الخدمة الأنسب لحالتك.',
     body2:
-      'لطلب خدمة أو طرح سؤال أو مناقشة عرض السعر، راسلنا مباشرة عبر واتساب. إنها الطريقة الأسهل للوصول إلى الفريق ومشاركة تفاصيل مكانك.',
+      'لطلب خدمة أو طرح سؤال أو مناقشة عرض السعر، استخدم نموذج التواصل في هذه الصفحة. إنها الطريقة الأسهل للوصول إلى الفريق ومشاركة تفاصيل مكانك.',
     checklist: [
       'تنظيف المنازل',
       'تنظيف المباني',
       'مكافحة الحشرات',
-      'تواصل مباشر عبر واتساب',
+      'تواصل مباشر',
     ],
     locationLabel: 'موقعنا',
     locationValue: 'شارع 169، حولي، الكويت',
@@ -348,7 +349,7 @@ const ar: Copy = {
         text: 'ناقش التنظيف ومكافحة الحشرات معًا، دون الحاجة إلى التنسيق مع أكثر من مزوّد.',
       },
       {
-        title: 'تواصل مريح عبر واتساب',
+        title: 'تواصل مريح',
         text: 'شارك تفاصيل مكانك واطرح أسئلتك، وأبقِ المحادثة في مكان واحد.',
       },
     ],
@@ -358,7 +359,7 @@ const ar: Copy = {
     eyebrow: 'كيف تبدأ',
     title: 'ثلاث خطوات بسيطة لمساحة أنظف.',
     description:
-      'لا نماذج طويلة ولا حسابات. ابدأ المحادثة عبر واتساب ودعنا نتولى الباقي معك خطوة بخطوة.',
+      'لا حسابات ولا إجراءات طويلة. اختر الخدمة وشارك بعض التفاصيل عن مكانك.',
     steps: [
       {
         number: '01',
@@ -367,8 +368,8 @@ const ar: Copy = {
       },
       {
         number: '02',
-        title: 'راسلنا عبر واتساب',
-        text: 'تواصل مع الفريق مباشرة، وأخبرنا بما تحتاجه، وشارك أي تفاصيل مفيدة.',
+        title: 'أرسل طلبك',
+        text: 'أخبرنا بما تحتاجه وأي تفاصيل تساعدنا على فهم مكانك.',
       },
       {
         number: '03',
@@ -382,7 +383,7 @@ const ar: Copy = {
     eyebrow: 'تواصل وطلب الخدمة',
     title: 'أخبرنا بما تحتاجه.',
     description:
-      'أرسل استفسارك عبر النموذج، وسيُفتح واتساب برسالتك جاهزة للإرسال. يمكنك أيضًا التواصل معنا مباشرة عبر بيانات الاتصال.',
+      'أرسل استفسارك عبر النموذج، وسيُفتح واتساب برسالتك جاهزة للإرسال. يمكنك أيضًا العثور على موقعنا في هذه الصفحة.',
     info: {
       whatsappLabel: 'واتساب',
       whatsappValue: '+965 6505 9502',
@@ -429,6 +430,7 @@ const ar: Copy = {
     whatsappCta: 'تحدث معنا عبر واتساب',
     locationLabel: 'الموقع',
     backToTop: 'العودة إلى الأعلى',
+    credit: 'تصميم تجريبي مقدم من TRIBAL³',
     floatingWhatsapp: 'تواصل مع الفراشه كلين عبر واتساب',
   },
 }

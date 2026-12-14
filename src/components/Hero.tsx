@@ -1,23 +1,11 @@
 import { useLanguage } from '../i18n/useLanguage'
-import { WHATSAPP_DISPLAY, whatsappLink } from '../lib/site'
 import { ButterflyMark } from './Brand'
-import {
-  ArrowRightIcon,
-  ArrowUpRightIcon,
-  MapPinIcon,
-  SparkleIcon,
-  WhatsAppIcon,
-} from './icons'
+import { ArrowRightIcon, MapPinIcon, SparkleIcon } from './icons'
 import './Hero.css'
 
 export function Hero() {
   const { t, lang } = useLanguage()
-  const marqueeItems = [
-    t.brand.name,
-    ...t.hero.tags,
-    t.hero.location,
-    t.contact.info.whatsappLabel,
-  ]
+  const marqueeItems = [t.brand.name, ...t.hero.tags, t.hero.location]
 
   return (
     <section id="home" className="hero" aria-labelledby="hero-title">
@@ -42,15 +30,6 @@ export function Hero() {
             <a className="btn btn--primary" href="#contact">
               {t.hero.primaryCta}
               <ArrowRightIcon className="btn__arrow icon-directional" />
-            </a>
-            <a
-              className="btn btn--whatsapp"
-              href={whatsappLink()}
-              target="_blank"
-              rel="noopener noreferrer"
-            >
-              <WhatsAppIcon />
-              {t.hero.secondaryCta}
             </a>
           </div>
 
@@ -100,24 +79,6 @@ export function Hero() {
                 decoding="async"
               />
             </figure>
-
-            <a
-              className="hero__card"
-              href={whatsappLink()}
-              target="_blank"
-              rel="noopener noreferrer"
-            >
-              <span className="hero__card-icon">
-                <WhatsAppIcon />
-              </span>
-              <span className="hero__card-text">
-                <span className="hero__card-label">{t.hero.directLabel}</span>
-                <span className="hero__card-value" dir="ltr">
-                  {WHATSAPP_DISPLAY}
-                </span>
-              </span>
-              <ArrowUpRightIcon className="hero__card-arrow icon-directional" />
-            </a>
           </div>
         </div>
       </div>

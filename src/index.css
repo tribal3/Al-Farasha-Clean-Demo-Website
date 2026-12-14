@@ -179,6 +179,41 @@ p {
   padding-block: clamp(4.75rem, 9vw, 8.75rem);
 }
 
+.section-divider {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 1rem;
+  width: min(calc(100% - (var(--gutter) * 2)), var(--container));
+  height: 1.35rem;
+  margin-inline: auto;
+  pointer-events: none;
+}
+
+.section-divider::before,
+.section-divider::after {
+  content: '';
+  flex: 1;
+  height: 1px;
+  background: linear-gradient(
+    90deg,
+    transparent,
+    rgba(12, 36, 33, 0.34) 8%,
+    rgba(12, 36, 33, 0.34) 92%,
+    transparent
+  );
+}
+
+.section-divider__mark {
+  flex: none;
+  width: 9px;
+  height: 9px;
+  border: 1px solid var(--gold);
+  background: var(--paper);
+  box-shadow: 0 0 0 6px var(--paper);
+  transform: rotate(45deg);
+}
+
 .sr-only {
   position: absolute;
   width: 1px;

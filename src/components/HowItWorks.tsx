@@ -1,16 +1,9 @@
 import type { CSSProperties } from 'react'
 import { useLanguage } from '../i18n/useLanguage'
-import { whatsappLink } from '../lib/site'
-import {
-  ArrowRightIcon,
-  SparkleIcon,
-  SurfaceIcon,
-  WhatsAppChatIcon,
-  WhatsAppIcon,
-} from './icons'
+import { ChatIcon, SparkleIcon, SurfaceIcon } from './icons'
 import './HowItWorks.css'
 
-const stepIcons = [SurfaceIcon, WhatsAppChatIcon, SparkleIcon]
+const stepIcons = [SurfaceIcon, ChatIcon, SparkleIcon]
 
 export function HowItWorks() {
   const { t } = useLanguage()
@@ -50,19 +43,6 @@ export function HowItWorks() {
               </article>
             )
           })}
-        </div>
-
-        <div className="how__cta reveal">
-          <a
-            className="btn btn--whatsapp"
-            href={whatsappLink()}
-            target="_blank"
-            rel="noopener noreferrer"
-          >
-            <WhatsAppIcon />
-            {t.how.cta}
-            <ArrowRightIcon className="btn__arrow icon-directional" />
-          </a>
         </div>
       </div>
     </section>

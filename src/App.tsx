@@ -3,6 +3,7 @@ import { useScrollReveal } from './hooks/useScrollReveal'
 import { Navbar } from './components/Navbar'
 import { Hero } from './components/Hero'
 import { Services } from './components/Services'
+import { SectionDivider } from './components/SectionDivider'
 import { About } from './components/About'
 import { WhyUs } from './components/WhyUs'
 import { HowItWorks } from './components/HowItWorks'
@@ -24,9 +25,13 @@ function App() {
       <main id="main-content" tabIndex={-1}>
         <Hero />
         <Services />
+        <SectionDivider />
         <About />
+        <SectionDivider />
         <WhyUs />
+        <SectionDivider />
         <HowItWorks />
+        <SectionDivider />
         <Contact />
       </main>
       <Footer />

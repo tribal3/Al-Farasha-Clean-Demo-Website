@@ -1,6 +1,6 @@
 import { useEffect, useRef, useState } from 'react'
 import { useLanguage } from '../i18n/useLanguage'
-import { WHATSAPP_DISPLAY, whatsappLink } from '../lib/site'
+import { whatsappLink } from '../lib/site'
 import { Brand } from './Brand'
 import { LanguageSwitcher } from './LanguageSwitcher'
 import {
@@ -219,15 +219,6 @@ export function Navbar() {
             >
               <WhatsAppIcon />
               {t.hero.secondaryCta}
-            </a>
-            <a className="mobile-nav__contact" href={whatsappLink()} target="_blank" rel="noopener noreferrer">
-              <WhatsAppIcon />
-              <span>
-                <span className="mobile-nav__contact-label">
-                  {t.contact.info.whatsappLabel}
-                </span>
-                <span dir="ltr">{WHATSAPP_DISPLAY}</span>
-              </span>
             </a>
             <a
               className="mobile-nav__contact"

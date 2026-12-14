@@ -2,14 +2,12 @@ import type { CSSProperties } from 'react'
 import { useLanguage } from '../i18n/useLanguage'
 import { serviceOrder } from '../i18n/content'
 import type { ServiceId } from '../i18n/content'
-import { serviceImages, whatsappLink } from '../lib/site'
+import { serviceImages } from '../lib/site'
 import {
-  ArrowUpRightIcon,
   BuildingIcon,
   HomeIcon,
   PestIcon,
   SparkleIcon,
-  WhatsAppIcon,
 } from './icons'
 import './Services.css'
 
@@ -78,16 +76,6 @@ export function Services() {
                 <div className="service-card__body">
                   <h3 className="service-card__title">{service.title}</h3>
                   <p className="service-card__desc">{service.description}</p>
-                  <a
-                    className="service-card__link"
-                    href={whatsappLink(service.waMessage)}
-                    target="_blank"
-                    rel="noopener noreferrer"
-                  >
-                    <WhatsAppIcon />
-                    <span>{t.services.enquire}</span>
-                    <ArrowUpRightIcon className="service-card__arrow icon-directional" />
-                  </a>
                 </div>
                 </article>
               </div>

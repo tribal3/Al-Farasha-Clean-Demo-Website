@@ -1,13 +1,8 @@
 import { useLanguage } from '../i18n/useLanguage'
 import { serviceOrder } from '../i18n/content'
-import { MAP_URL, WHATSAPP_DISPLAY, whatsappLink } from '../lib/site'
+import { MAP_URL } from '../lib/site'
 import { Brand, ButterflyMark } from './Brand'
-import {
-  ArrowUpIcon,
-  ArrowUpRightIcon,
-  MapPinIcon,
-  WhatsAppIcon,
-} from './icons'
+import { ArrowUpIcon, MapPinIcon } from './icons'
 import './Footer.css'
 
 const year = new Date().getFullYear()
@@ -39,15 +34,6 @@ export function Footer() {
             <Brand light />
           </a>
           <p className="footer__tagline">{t.footer.tagline}</p>
-          <a
-            className="btn btn--whatsapp btn--sm"
-            href={whatsappLink()}
-            target="_blank"
-            rel="noopener noreferrer"
-          >
-            <WhatsAppIcon />
-            {t.footer.whatsappCta}
-          </a>
         </div>
 
         <div className="footer__columns">
@@ -79,17 +65,6 @@ export function Footer() {
               <li>
                 <a
                   className="footer__contact-link"
-                  href={whatsappLink()}
-                  target="_blank"
-                  rel="noopener noreferrer"
-                >
-                  <WhatsAppIcon />
-                  <span dir="ltr">{WHATSAPP_DISPLAY}</span>
-                </a>
-              </li>
-              <li>
-                <a
-                  className="footer__contact-link"
                   href={MAP_URL}
                   target="_blank"
                   rel="noopener noreferrer"
@@ -98,25 +73,17 @@ export function Footer() {
                   <span>{t.contact.info.locationValue}</span>
                 </a>
               </li>
-              <li>
-                <a
-                  className="footer__chat-link"
-                  href={whatsappLink()}
-                  target="_blank"
-                  rel="noopener noreferrer"
-                >
-                  {t.footer.whatsappCta}
-                  <ArrowUpRightIcon className="icon-directional" />
-                </a>
-              </li>
             </ul>
           </div>
         </div>
       </div>
 
       <div className="container footer__bottom">
-        <p>
-          © {year} {t.brand.name}. {t.footer.rights}
+        <p className="footer__legal">
+          <span>
+            © {year} {t.brand.name}. {t.footer.rights}
+          </span>
+          <span className="footer__credit">{t.footer.credit}</span>
         </p>
         <div className="footer__bottom-right">
           <span className="footer__location">

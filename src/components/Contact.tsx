@@ -3,7 +3,7 @@ import type { CSSProperties, FormEvent } from 'react'
 import { useLanguage } from '../i18n/useLanguage'
 import { serviceOrder } from '../i18n/content'
 import type { ServiceId } from '../i18n/content'
-import { MAP_URL, WHATSAPP_DISPLAY, whatsappLink } from '../lib/site'
+import { MAP_URL, whatsappLink } from '../lib/site'
 import {
   ArrowRightIcon,
   ArrowUpRightIcon,
@@ -77,29 +77,6 @@ export function Contact() {
           <p className="contact__desc">{t.contact.description}</p>
 
           <div className="contact__rows">
-            <a
-              className="contact__row"
-              href={whatsappLink()}
-              target="_blank"
-              rel="noopener noreferrer"
-            >
-              <span className="contact__row-icon" aria-hidden="true">
-                <WhatsAppIcon />
-              </span>
-              <span className="contact__row-body">
-                <span className="contact__row-label">
-                  {t.contact.info.whatsappLabel}
-                </span>
-                <strong className="contact__row-value" dir="ltr">
-                  {WHATSAPP_DISPLAY}
-                </strong>
-                <span className="contact__row-link">
-                  {t.contact.info.whatsappCta}
-                  <ArrowUpRightIcon className="icon-directional" />
-                </span>
-              </span>
-            </a>
-
             <a
               className="contact__row"
               href={MAP_URL}

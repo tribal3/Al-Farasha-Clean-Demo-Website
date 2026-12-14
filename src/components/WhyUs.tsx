@@ -1,16 +1,12 @@
 import type { CSSProperties } from 'react'
 import { useLanguage } from '../i18n/useLanguage'
-import { whatsappLink } from '../lib/site'
 import { ButterflyMark } from './Brand'
 import {
-  ArrowUpRightIcon,
   ChatIcon,
   ClockIcon,
   HandshakeIcon,
   SparkleIcon,
   SurfaceIcon,
-  WhatsAppChatIcon,
-  WhatsAppIcon,
 } from './icons'
 import './WhyUs.css'
 
@@ -20,7 +16,7 @@ const benefitIcons = [
   ClockIcon,
   ChatIcon,
   HandshakeIcon,
-  WhatsAppChatIcon,
+  ChatIcon,
 ]
 
 export function WhyUs() {
@@ -69,20 +65,6 @@ export function WhyUs() {
               </div>
             )
           })}
-        </div>
-
-        <div className="why__cta reveal">
-          <p className="why__cta-text">{t.why.cta}</p>
-          <a
-            className="btn btn--light btn--sm"
-            href={whatsappLink()}
-            target="_blank"
-            rel="noopener noreferrer"
-          >
-            <WhatsAppIcon />
-            {t.hero.secondaryCta}
-            <ArrowUpRightIcon className="btn__arrow icon-directional" />
-          </a>
         </div>
       </div>
     </section>

@@ -1,13 +1,7 @@
 import type { CSSProperties } from 'react'
 import { useLanguage } from '../i18n/useLanguage'
-import { whatsappLink } from '../lib/site'
 import { ButterflyMark } from './Brand'
-import {
-  ArrowRightIcon,
-  CheckIcon,
-  MapPinIcon,
-  WhatsAppIcon,
-} from './icons'
+import { ArrowRightIcon, CheckIcon, MapPinIcon } from './icons'
 import './About.css'
 
 export function About() {
@@ -44,15 +38,6 @@ export function About() {
           <p className="about__quote">{t.about.quote}</p>
 
           <div className="about__actions">
-            <a
-              className="btn btn--primary"
-              href={whatsappLink()}
-              target="_blank"
-              rel="noopener noreferrer"
-            >
-              <WhatsAppIcon />
-              {t.about.cta}
-            </a>
             <a className="link-arrow" href="#services">
               {t.nav.services}
               <ArrowRightIcon className="icon-directional" />
