@@ -1,0 +1,92 @@
+main:focus {
+  outline: none;
+}
+
+.wa-float {
+  position: fixed;
+  z-index: 160;
+  inset-inline-end: clamp(1rem, 2.5vw, 1.75rem);
+  bottom: clamp(1rem, 2.5vw, 1.6rem);
+  display: flex;
+  align-items: center;
+  gap: 0.1rem;
+  padding: 0.9rem;
+  border-radius: 999px;
+  color: #ffffff;
+  background: linear-gradient(145deg, #16a05d 0%, var(--green) 55%, var(--green-deep) 100%);
+  box-shadow:
+    0 20px 36px -16px rgba(9, 95, 57, 0.7),
+    inset 0 1px 0 rgba(255, 255, 255, 0.25);
+  transition:
+    transform 0.35s var(--ease),
+    box-shadow 0.35s var(--ease);
+}
+
+.wa-float:hover {
+  transform: translateY(-3px);
+  box-shadow:
+    0 26px 44px -16px rgba(9, 95, 57, 0.8),
+    inset 0 1px 0 rgba(255, 255, 255, 0.25);
+}
+
+.wa-float > svg {
+  position: relative;
+  z-index: 1;
+  width: 27px;
+  height: 27px;
+  flex: none;
+}
+
+.wa-float__pulse {
+  position: absolute;
+  inset: 0;
+  border-radius: inherit;
+  background: rgba(22, 160, 93, 0.5);
+  animation: pulse-ring 2.6s var(--ease-out) infinite;
+  z-index: 0;
+}
+
+.wa-float__label {
+  position: relative;
+  z-index: 1;
+  max-width: 0;
+  overflow: hidden;
+  opacity: 0;
+  font-size: 0.82rem;
+  font-weight: 700;
+  white-space: nowrap;
+  transition:
+    max-width 0.4s var(--ease),
+    opacity 0.3s var(--ease),
+    margin 0.4s var(--ease);
+}
+
+.wa-float:hover .wa-float__label,
+.wa-float:focus-visible .wa-float__label {
+  max-width: 130px;
+  margin-inline-start: 0.3rem;
+  opacity: 1;
+}
+
+html[lang='ar'] .wa-float__label {
+  font-size: 0.88rem;
+  font-weight: 600;
+}
+
+@media (max-width: 560px) {
+  .wa-float {
+    padding: 0.85rem;
+  }
+
+  .wa-float > svg {
+    width: 25px;
+    height: 25px;
+  }
+
+  .wa-float:hover .wa-float__label,
+  .wa-float:focus-visible .wa-float__label {
+    max-width: 0;
+    margin-inline-start: 0;
+    opacity: 0;
+  }
+}
